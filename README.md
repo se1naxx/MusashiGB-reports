@@ -32,9 +32,9 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 
 ## 現在の精度（2026-12-09、PPU WIP）
 
-- STD マニフェスト 151/9/3、CGB マニフェスト 151/9/3、GATE PASS、0 回帰
-- Mooneye 94/105（95 には 1 本届かず。残り intr_2_mode0_timing_sprites は FIFO ドレインの調査中）
+- STD マニフェスト 152/8/3、CGB マニフェスト 151/9/3、GATE PASS、0 回帰
+- Mooneye 95/105（意図したハードウェア構成で集計。残り intr_2_mode0_timing_sprites（#38）は理由の分かる FAIL のまま、未解決）
 - Mealybug DMG 24/24、CGB-C 11/20、CGB-D 17/20
-- Blargg 全合格、dmg-acid2 0px、cgb-acid2 0px
+- Blargg 全合格（31 本）、dmg-acid2 0px、cgb-acid2 0px（色補正 OFF で再測定し MD5 完全一致を確認）
 
 公開版 0.8.7.5a の数字は STD 147/13/3、CGB 146/14/3、Mooneye 89/105。WIP の数字と混同しないこと。
