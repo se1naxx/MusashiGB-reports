@@ -12,6 +12,7 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 | 2026-12-08 | [sgb_system_menu_plan_2026-12-08.md](sgb_system_menu_plan_2026-12-08.md) | SGB システムメニュー計画（第 1〜2 段）※隠しコマンドの詳細は省略 |
 | 2026-12-08 | [ppu_timing_plan_2026-12-08.md](ppu_timing_plan_2026-12-08.md) | PPU タイミング計画 |
 | 2026-12-08 | [muppi_ui_spec_2026-12-08.md](muppi_ui_spec_2026-12-08.md) | Muppi（GB メモリカートリッジ書き込みツール）UI 仕様 |
+| 2026-12-09 | [muppi_concept_2026-12-09.md](muppi_concept_2026-12-09.md) | Muppi 構想（Loppi 型 GB カートリッジ書き込みプラグイン） |
 | 2026-12-08 | [gb_operator_volunteer_ask_2026-12-08.md](gb_operator_volunteer_ask_2026-12-08.md) | GB Operator プラグイン調査の協力依頼文案 |
 | 2026-12-09 | [mealybug_cgb_2026-12-09.md](mealybug_cgb_2026-12-09.md) | Mealybug CGB 測定と改善（DMG 24/24、CGB-C 11/20、CGB-D 17/20） |
 | 2026-12-09 | [mooneye_95_2026-12-09.md](mooneye_95_2026-12-09.md) | Mooneye 95 を目指した PPU 修正（94/105、残り 1 本は理由の分かる FAIL） |
