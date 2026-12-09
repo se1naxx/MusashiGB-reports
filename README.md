@@ -25,6 +25,7 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 | 2026-12-09 | [ppu_odd_behavior_2026-12-09.md](ppu_odd_behavior_2026-12-09.md) | SGB ブート DIV のヘッダ依存：Mooneye 97/105 達成 |
 | 2026-12-09 | [mooneye_pixel_trigger_2026-12-09.md](mooneye_pixel_trigger_2026-12-09.md) | Mooneye #38：6 ドットの正体は画素遅延＋終了ゲートの組み合わせ |
 | 2026-12-09 | [mooneye_pixel_trigger_evidence_2026-12-09.md](mooneye_pixel_trigger_evidence_2026-12-09.md) | Mooneye #38：画素出力・終了ゲートの実機資料による根拠調査 |
+| 2026-12-09 | [ppu_test_rerun_2026-12-09.md](ppu_test_rerun_2026-12-09.md) | PPU WIP 全テスト回し直し：基準値とすべて一致、退行 0 |
 | 2026-12-10 | [arrival_checklist_2026-12-10.md](arrival_checklist_2026-12-10.md) | カートリッジ・水晶到着時の確認リスト |
 
 ## 方針
