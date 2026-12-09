@@ -29,6 +29,7 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 | 2026-12-09 | [mooneye_pixel_trigger_next_2026-12-09.md](mooneye_pixel_trigger_next_2026-12-09.md) | Mooneye #38：SameBoy obj_size と初フェッチ測定、設計案 D1（実装なし） |
 | 2026-12-09 | [terry_color_088_2026-12-09.md](terry_color_088_2026-12-09.md) | 0.8.8 テリーの色の調査：イントロまでは再現せず、原因未特定 |
 | 2026-12-09 | [terry_color_088_video_2026-12-09.md](terry_color_088_video_2026-12-09.md) | 0.8.8 テリーの色の再調査（動画比較）：「自動だけオレンジ」は再現せず、起動遅れを発見 |
+| 2026-12-09 | [gemini_mean_tests_2026-12-09.md](gemini_mean_tests_2026-12-09.md) | Gemini の 5 つの意地悪なテスト：クラッシュ 0、再現した問題 4 件、修正案 9 件 |
 | 2026-12-10 | [arrival_checklist_2026-12-10.md](arrival_checklist_2026-12-10.md) | カートリッジ・水晶到着時の確認リスト |
 
 ## 方針
