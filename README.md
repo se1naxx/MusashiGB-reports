@@ -17,6 +17,9 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 | 2026-12-09 | [mealybug_cgb_2026-12-09.md](mealybug_cgb_2026-12-09.md) | Mealybug CGB 測定と改善（DMG 24/24、CGB-C 11/20、CGB-D 17/20） |
 | 2026-12-09 | [mooneye_95_2026-12-09.md](mooneye_95_2026-12-09.md) | Mooneye 95 を目指した PPU 修正（94/105、残り 1 本は理由の分かる FAIL） |
 | 2026-12-09 | [mooneye_fifo_drain_2026-12-09.md](mooneye_fifo_drain_2026-12-09.md) | FIFO ドレイン調査（#38 は理由の分かる FAIL のまま、修正なし） |
+| 2026-12-09 | [accuracy_next_2026-12-09.md](accuracy_next_2026-12-09.md) | unused_hwio-C 修正：Mooneye 95/105 達成 |
+| 2026-12-09 | [accuracy_recheck_2026-12-09.md](accuracy_recheck_2026-12-09.md) | 全スコア再確認（STD 152/8/3・Mooneye 95/105・退行 0） |
+| 2026-12-09 | [mooneye_sameboy_2026-12-09.md](mooneye_sameboy_2026-12-09.md) | Mooneye #38：SameBoy ソース読み調査 |
 | 2026-12-10 | [arrival_checklist_2026-12-10.md](arrival_checklist_2026-12-10.md) | カートリッジ・水晶到着時の確認リスト |
 
 ## 方針
