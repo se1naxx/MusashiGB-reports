@@ -33,6 +33,8 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 | 2026-12-09 | [terry_color_088_log_2026-12-09.md](terry_color_088_log_2026-12-09.md) | 0.8.8 テリーの色の原因特定：MLT_REQ による SGB 検出、AUTO は実機にない組み合わせ |
 | 2026-12-10 | [arrival_checklist_2026-12-10.md](arrival_checklist_2026-12-10.md) | カートリッジ・水晶到着時の確認リスト |
 | 2026-12-10 | [riko_owned_roms_2026-12-10.md](riko_owned_roms_2026-12-10.md) | リコの持っているソフト 12 本（日本語版）とカートリッジの種類 |
+| 2026-12-10 | [apu_plan_2026-12-10.md](apu_plan_2026-12-10.md) | APU 調査・修正計画書（samesuite APU 41 本、CH1・CH2 共通原因から調査） |
+| 2026-12-10 | [cartridge_dump_2026-12-10.md](cartridge_dump_2026-12-10.md) | カートリッジ吸い出し結果（桃太郎コレクション 2 は電撃 2 のみ、HuC1・HuC3 はファームウェア対応待ち） |
 
 ## 方針
 
