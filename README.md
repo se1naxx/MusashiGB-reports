@@ -32,6 +32,7 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 | 2026-12-09 | [gemini_mean_tests_2026-12-09.md](gemini_mean_tests_2026-12-09.md) | Gemini の 5 つの意地悪なテスト：クラッシュ 0、再現した問題 4 件、修正案 9 件 |
 | 2026-12-09 | [terry_color_088_log_2026-12-09.md](terry_color_088_log_2026-12-09.md) | 0.8.8 テリーの色の原因特定：MLT_REQ による SGB 検出、AUTO は実機にない組み合わせ |
 | 2026-12-10 | [arrival_checklist_2026-12-10.md](arrival_checklist_2026-12-10.md) | カートリッジ・水晶到着時の確認リスト |
+| 2026-12-10 | [riko_owned_roms_2026-12-10.md](riko_owned_roms_2026-12-10.md) | リコの持っているソフト 12 本（日本語版）とカートリッジの種類 |
 
 ## 方針
 
@@ -41,11 +42,11 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 - 公開物には、リコ以外の個人名は載せない。
 - ROM・セーブ・boot ROM・SGB1.sfc は入れない。
 
-## 現在の精度（2026-12-09、PPU WIP）
+## 現在の精度（2026-12-10、PPU WIP）
 
-- STD マニフェスト 152/8/3、CGB マニフェスト 151/9/3、GATE PASS、0 回帰
-- Mooneye 95/105（意図したハードウェア構成で集計。残り intr_2_mode0_timing_sprites（#38）は理由の分かる FAIL のまま、未解決）
+- STD マニフェスト 154/6/3、CGB マニフェスト 153/7/3、GATE PASS、0 回帰
+- Mooneye 97/105（意図したハードウェア構成で集計。残り intr_2_mode0_timing_sprites（#38）は理由の分かる FAIL のまま、未解決）
 - Mealybug DMG 24/24、CGB-C 11/20、CGB-D 17/20
-- Blargg 全合格（31 本）、dmg-acid2 0px、cgb-acid2 0px（色補正 OFF で再測定し MD5 完全一致を確認）
+- Blargg 47/51（oam_bug 2・4・5・8 は既知の未実装のため FAIL）、dmg-acid2 0px、cgb-acid2 0px（色補正 OFF で再測定し MD5 完全一致を確認）
 
 公開版 0.8.7.5a の数字は STD 147/13/3、CGB 146/14/3、Mooneye 89/105。WIP の数字と混同しないこと。
