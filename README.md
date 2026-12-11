@@ -36,6 +36,8 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 | 2026-12-10 | [apu_plan_2026-12-10.md](apu_plan_2026-12-10.md) | APU 調査・修正計画書（samesuite APU 41 本、CH1・CH2 共通原因から調査） |
 | 2026-12-10 | [cartridge_dump_2026-12-10.md](cartridge_dump_2026-12-10.md) | カートリッジ吸い出し結果（桃太郎コレクション 2 は電撃 2 のみ、HuC1・HuC3 はファームウェア対応待ち） |
 | 2026-12-10 | [pokemon_trade_setup_2026-12-10.md](pokemon_trade_setup_2026-12-10.md) | ポケモンクリスタル（日本語版）交換テスト：JP クリスタル同士の交換が成立（§18）＋ Windows 手動交換の動画 |
+| 2026-12-11 | [special_cart_dump_boot_2026-12-11.md](special_cart_dump_boot_2026-12-11.md) | 特殊カート 3 本（HuC1・HuC3・MMM01）の吸い出しと起動：実機で ROM・セーブとも読めた、MusashiGB で起動した |
+| 2026-12-11 | [gbmem_hidden_map_2026-12-11.md](gbmem_hidden_map_2026-12-11.md) | GB メモリカートリッジの隠れた地図（256 バイト）の読み取りと 10 バイトの調査：意味は未解決、書き込みの門は 3 つ |
 
 ## 方針
 
