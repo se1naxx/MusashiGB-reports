@@ -39,6 +39,7 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 | 2026-12-11 | [special_cart_dump_boot_2026-12-11.md](special_cart_dump_boot_2026-12-11.md) | 特殊カート 3 本（HuC1・HuC3・MMM01）の吸い出しと起動：実機で ROM・セーブとも読めた、MusashiGB で起動した |
 | 2026-12-11 | [gbmem_hidden_map_2026-12-11.md](gbmem_hidden_map_2026-12-11.md) | GB メモリカートリッジの隠れた地図（256 バイト）の読み取りと 10 バイトの調査：意味は未解決、書き込みの門は 3 つ |
 | 2026-12-12 | [muppi_w1_progress_2026-12-12.md](muppi_w1_progress_2026-12-12.md) | Muppi 進捗：GB メモリカートリッジへの試し書き 1 が実機で成功 |
+| 2026-12-12 | [muppi_w1_complete_2026-12-12.md](muppi_w1_complete_2026-12-12.md) | Muppi W1 完成：GB メモリカートリッジの空きブロックへゲーム 1 本（32 KB）を全部書けた ※手順の詳細は省略 |
 
 ## 方針
 
