@@ -38,6 +38,7 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 | 2026-12-10 | [pokemon_trade_setup_2026-12-10.md](pokemon_trade_setup_2026-12-10.md) | ポケモンクリスタル（日本語版）交換テスト：JP クリスタル同士の交換が成立（§18）＋ Windows 手動交換の動画 |
 | 2026-12-11 | [special_cart_dump_boot_2026-12-11.md](special_cart_dump_boot_2026-12-11.md) | 特殊カート 3 本（HuC1・HuC3・MMM01）の吸い出しと起動：実機で ROM・セーブとも読めた、MusashiGB で起動した |
 | 2026-12-11 | [gbmem_hidden_map_2026-12-11.md](gbmem_hidden_map_2026-12-11.md) | GB メモリカートリッジの隠れた地図（256 バイト）の読み取りと 10 バイトの調査：意味は未解決、書き込みの門は 3 つ |
+| 2026-12-12 | [muppi_w1_progress_2026-12-12.md](muppi_w1_progress_2026-12-12.md) | Muppi 進捗：GB メモリカートリッジへの試し書き 1 が実機で成功 |
 
 ## 方針
 
