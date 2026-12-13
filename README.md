@@ -342,3 +342,4 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 | 2026-12-14 | [apu_loop_2026-12-14_0250_b1.md](apu_loop_2026-12-14_0250_b1.md) | 難所班B 02:50回 班B1 daid・cgb-acid-hell（DMG白化機構の起床後分離設計を事前固定、bgp・acid-hell観測設計固定、最大【+5】・期待【+0】・主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0250_b2.md](apu_loop_2026-12-14_0250_b2.md) | 難所班B 02:50回 班B2 strikethrough・bully（bully GBC前提判別とΔ観測の手順書固定、bully DMG判別セルはローカル材料なし確定、最大【+3】・期待【+0】・主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0250_b3.md](apu_loop_2026-12-14_0250_b3.md) | 難所班B 02:50回 班B3 sgb-ext-test・台帳（CorruptStart参照値はローカル材料なし確定、A/B退行面材料整理、台帳不変、主張可能【+0】） |
+| 2026-12-14 | [groupc_k3a_discrimination_2026-12-14.md](groupc_k3a_discrimination_2026-12-14.md) | Group C最大+3段B判別確定（K3案A決定後、予測差・反証条件固定、実測手順、最大【+3】期待凍結【+2】主張可能【+0】） |
