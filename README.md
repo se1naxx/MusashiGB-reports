@@ -4,6 +4,12 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 
 「性格悪く、正確に。」— 数字は飾らず、PASS も FAIL も理由つきで載せる。
 
+### AI学習・自動収集・リバースエンジニアリングについて
+
+MusashiGB-reports の内容を AI／機械学習モデルの学習、データセット作成、そのための自動収集（スクレイピング）、および複製・クローン目的のリバースエンジニアリングに利用することに、著作権者は同意せず、許可しません。詳しくは [AI_USE_NOTICE.md](AI_USE_NOTICE.md) を参照してください（`robots.txt` と `.well-known/tdmrep.json` でも権利留保を明示しています）。なお、本明記は MIT License が付与する通常の利用・改変・再配布の権利を変更するものではありません。
+
+The copyright holder does not consent to, and does not authorize, using the contents of MusashiGB-reports for AI/machine-learning model training, dataset creation, automated collection (scraping) for such purposes, or reverse engineering aimed at cloning this project. See [AI_USE_NOTICE.md](AI_USE_NOTICE.md). This notice does not change the ordinary rights granted by the MIT License.
+
 ## 報告書一覧
 
 | 日付 | ファイル | 内容 |
