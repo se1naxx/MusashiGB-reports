@@ -428,3 +428,4 @@ The copyright holder does not consent to, and does not authorize, using the cont
 | 2026-12-14 | [apu_loop_2026-12-14_0435_b2.md](apu_loop_2026-12-14_0435_b2.md) | 難所班B 04:35回 班B2 strikethrough・bully（VBK/SVBK読み書き非対称・SVBK0読み戻し$F8と実効1の食い違い、パレットindex自動増加はデータ書きのみ、最大【+3】・期待【+0】・主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0435_b3.md](apu_loop_2026-12-14_0435_b3.md) | 難所班B 04:35回 班B3 sgb-ext-test・台帳（MASK_EN凍結の焼き込み非対称、転送4コマンド共通ヒューリスティック、台帳PASS236/FAIL25/INFO3不変、主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0437_b2.md](apu_loop_2026-12-14_0437_b2.md) | 難所B2班 04:37回 bully DMG/GBC・strikethrough・sgb-ext-test（測定条件の機種導出マトリクス確定、SGB受信入口はCPUの$FF00書き込みのみ、sgb-extはHW_SGB固定で期待画像の機種出所未確認、最大【+4】・期待【+0】・主張可能【+0】） |
+| 2026-12-14 | [apu_loop_2026-12-14_0510_latch_sgb.md](apu_loop_2026-12-14_0510_latch_sgb.md) | latch・sgb班 05:10回 latch-rtc-test・sgb-ext-test（「実装すれば+1」は三条件連言で未証明のため期待244へ入れられない理由を固定、順位反転条件(a)(b)(c)明示、時計HOLD非接触確認、S3未確定2点の決定材料のみ、最大【+1】条件付き・期待【+0】・主張可能【+0】） |
