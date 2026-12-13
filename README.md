@@ -342,3 +342,6 @@ MusashiGB の調査・修正報告書を置く場所。メインのリポジト�
 | 2026-12-14 | [apu_loop_2026-12-14_0250_b1.md](apu_loop_2026-12-14_0250_b1.md) | 難所班B 02:50回 班B1 daid・cgb-acid-hell（DMG白化機構の起床後分離設計を事前固定、bgp・acid-hell観測設計固定、最大【+5】・期待【+0】・主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0250_b2.md](apu_loop_2026-12-14_0250_b2.md) | 難所班B 02:50回 班B2 strikethrough・bully（bully GBC前提判別とΔ観測の手順書固定、bully DMG判別セルはローカル材料なし確定、最大【+3】・期待【+0】・主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0250_b3.md](apu_loop_2026-12-14_0250_b3.md) | 難所班B 02:50回 班B3 sgb-ext-test・台帳（CorruptStart参照値はローカル材料なし確定、A/B退行面材料整理、台帳不変、主張可能【+0】） |
+| 2026-12-14 | [apu_loop_2026-12-14_0350_b1.md](apu_loop_2026-12-14_0350_b1.md) | 難所班B1 03:50回：daid 4行・cgb-acid-hell（$FF47/$FF69着地とpend機構、LYC/STAT 3つの時計とORラッチ、最大+5・期待+0・主張可能+0・HOLD） |
+| 2026-12-14 | [apu_loop_2026-12-14_0350_b2.md](apu_loop_2026-12-14_0350_b2.md) | 難所班B2 03:50回：strikethrough・bully DMG/GBC（$FF46読み戻しと実転送元の分離、HDMA×OAM DMA重なり、最大+3・期待+0・主張可能+0・HOLD） |
+| 2026-12-14 | [apu_loop_2026-12-14_0350_b3.md](apu_loop_2026-12-14_0350_b3.md) | 難所班B3 03:50回：sgb-ext-test・台帳（受信部の棄却・保持の非対称、dispatch到達不変条件、台帳PASS236/FAIL25/INFO3不変、主張可能+0・HOLD） |
