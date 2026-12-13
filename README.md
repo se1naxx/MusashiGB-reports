@@ -428,3 +428,4 @@ The copyright holder does not consent to, and does not authorize, using the cont
 | 2026-12-14 | [apu_loop_2026-12-14_0435_b2.md](apu_loop_2026-12-14_0435_b2.md) | 難所班B 04:35回 班B2 strikethrough・bully（VBK/SVBK読み書き非対称・SVBK0読み戻し$F8と実効1の食い違い、パレットindex自動増加はデータ書きのみ、最大【+3】・期待【+0】・主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0435_b3.md](apu_loop_2026-12-14_0435_b3.md) | 難所班B 04:35回 班B3 sgb-ext-test・台帳（MASK_EN凍結の焼き込み非対称、転送4コマンド共通ヒューリスティック、台帳PASS236/FAIL25/INFO3不変、主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0437_b2.md](apu_loop_2026-12-14_0437_b2.md) | 難所B2班 04:37回 bully DMG/GBC・strikethrough・sgb-ext-test（測定条件の機種導出マトリクス確定、SGB受信入口はCPUの$FF00書き込みのみ、sgb-extはHW_SGB固定で期待画像の機種出所未確認、最大【+4】・期待【+0】・主張可能【+0】） |
+| 2026-12-14 | [apu_loop_2026-12-14_0502_ch4.md](apu_loop_2026-12-14_0502_ch4.md) | 難所A2班 05:02回 channel_4_freq_change専任（欠測の価格：任意1件欠測耐性は全判定粒度で0・致命行の欠測は補えない、最良容量は同定で欠測4件12パターン、適応解決は二値1・3クラス2+E・同定3+E試行、静かな誤同定0/8192、不明行への値補完は反転Uの引き受けと同義、最大+1・期待244内数でない・主張可能+0、HOLD維持） |
