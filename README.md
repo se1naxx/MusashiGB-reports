@@ -428,3 +428,4 @@ The copyright holder does not consent to, and does not authorize, using the cont
 | 2026-12-14 | [apu_loop_2026-12-14_0435_b2.md](apu_loop_2026-12-14_0435_b2.md) | 難所班B 04:35回 班B2 strikethrough・bully（VBK/SVBK読み書き非対称・SVBK0読み戻し$F8と実効1の食い違い、パレットindex自動増加はデータ書きのみ、最大【+3】・期待【+0】・主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0435_b3.md](apu_loop_2026-12-14_0435_b3.md) | 難所班B 04:35回 班B3 sgb-ext-test・台帳（MASK_EN凍結の焼き込み非対称、転送4コマンド共通ヒューリスティック、台帳PASS236/FAIL25/INFO3不変、主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0437_b2.md](apu_loop_2026-12-14_0437_b2.md) | 難所B2班 04:37回 bully DMG/GBC・strikethrough・sgb-ext-test（測定条件の機種導出マトリクス確定、SGB受信入口はCPUの$FF00書き込みのみ、sgb-extはHW_SGB固定で期待画像の機種出所未確認、最大【+4】・期待【+0】・主張可能【+0】） |
+| 2026-12-14 | [apu_loop_2026-12-14_0517_duty_nrx2.md](apu_loop_2026-12-14_0517_duty_nrx2.md) | 候補確定班 05:17回 duty・nrx2（E2b漏れ修理案3形の仮想検証、repBが電源断・DAC off両経路を封鎖し再トリガはbaseline位相、未使用384セル差は再トリガのみ、全264行243/264・退行0・TSVバイト一致、最大243・期待244凍結・主張可能+0、採用判断はリコ） |
