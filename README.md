@@ -453,3 +453,4 @@ The copyright holder does not consent to, and does not authorize, using the cont
 | 2026-12-14 | [apu_loop_2026-12-14_0505_b3.md](apu_loop_2026-12-14_0505_b3.md) | 難所班B 05:05回 班B3 sgb-ext-test・台帳（MASK_EN 1/2/3は消費側のみ相違・止まるのは凍結像更新だけ、未具体化コマンド分類は実装16件／記録のみ＋無視／完全無視なし、台帳PASS236/FAIL25/INFO3不変、主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0515_gc.md](apu_loop_2026-12-14_0515_gc.md) | Group C・channel_4統合班 05:15回（公開一次資料のみ。pace=0即時無効・timer period0=8・DIV-APU立ち下がり確認、channel_4書換え時挙動は検索範囲内で出ず、仕様決定(a)(b)材料1枚、最大【+3/+1余剰】期待凍結【+2】主張可能【+0】） |
 | 2026-12-14 | [v1_e2b_adoption_review_2026-12-14.md](v1_e2b_adoption_review_2026-12-14.md) | V1・E2b採用審査材料1枚（個別判定・全264行退行0・反証条件事前固定、主張可能+0、実装はリコ承認後） |
+| 2026-12-14 | [apu_loop_2026-12-14_0550_b1.md](apu_loop_2026-12-14_0550_b1.md) | daid・acid班 05:50回（bgp位相差の所在はLYC＋haltの組までで交絡未分離、acidはSCY着地競合を棄却しデータ依存の可視化へ、最大【+5】・期待【+0】・主張可能【+0】） |
