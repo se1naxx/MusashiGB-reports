@@ -1,5 +1,7 @@
 # MusashiGB 修正報告書
 
+English below.
+
 MusashiGB の調査・修正報告書を置く場所。メインのリポジトリ（[MusashiGB](https://github.com/se1naxx/MusashiGB)）とは別の枠。
 
 「性格悪く、正確に。」— 数字は飾らず、PASS も FAIL も理由つきで載せる。
@@ -500,3 +502,11 @@ The copyright holder does not consent to, and does not authorize, using the cont
 | 2026-12-14 | [apu_loop_2026-12-14_0805_b1.md](apu_loop_2026-12-14_0805_b1.md) | daid・acid班 08:05回（stop対の現行失敗画面を初めて保存：DMGは黒地白文字373px凍結で白化なし確定、mode3差252pxは文字列末尾の初期ロゴタイル残留7個×36pxで文字本体は参照と一致、黒化・未停止説棄却、bgp分離不能・acid参照条件差のみ維持、最大【+5】・期待【+0】・主張可能【+0】） |
 | 2026-12-14 | [apu_loop_2026-12-14_0807_b2.md](apu_loop_2026-12-14_0807_b2.md) | bully・strikethrough班 08:07回（DMG DMA判別セルの再構成：自作判別ROMでバス一致／S1／S2／S1∧S2／S1∨S2／旧常時$FFの6形署名がpairwiseに分離、T4 srcWRAM×通常data読みがバス一致とS1∨S2を分ける、対照hash全変種一致・旧常時$FFのみbully crash再現、最大【+3】・期待【+0】・主張可能【+0】） |
 | 2026-12-17 | [magic_word_explanation_2026-12-17.md](magic_word_explanation_2026-12-17.md) | MusashiGB 0.8.9c マジックワードの説明：なぜ理由付きで残すか、GBEmu時代の出所未記録部分（新規候補57件）、248/264は測定結果で機構理解の証明ではないこと、利用者への影響、CGB-Dで減らしたいこと、Puppyとの立ち位置の違い |
+
+---
+
+# MusashiGB Reports (English)
+
+Investigation and fix reports for MusashiGB, kept apart from the main
+repository. Honest to the hardware's quirks: numbers are shown as
+measured, and both PASS and FAIL come with their reasons.
